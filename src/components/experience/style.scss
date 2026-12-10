@@ -5,8 +5,22 @@
 
 .card {
   overflow: hidden;
+  position: relative;
   transition: border 0.5s;
   height: 100%;
+
+  .promotions-watermark {
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.5rem;
+    z-index: 0;
+    font-size: 0.85rem;
+    font-weight: normal;
+    color: rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+    user-select: none;
+    white-space: nowrap;
+  }
 
   .card-body {
     z-index: 10;

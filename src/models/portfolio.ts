@@ -2,7 +2,7 @@ import Job from './job'
 import Skill from './skill'
 import Section from './section'
 import Social from './social'
-import Edu from './edu'
+import Education from './education'
 import Service from './service'
 import Contact from './contact'
 
@@ -31,7 +31,7 @@ export default interface Portfolio {
         skillsHeadline: string
         skills: Skill[]
         eduHeadline: string
-        edu: Edu[]
+        edu: Education[]
         serviceHeadline: string
         service: Service[]
     }

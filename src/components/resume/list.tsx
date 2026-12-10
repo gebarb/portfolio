@@ -2,16 +2,16 @@ import React from "react";
 import TitleBox from "../titleBox";
 import Job from "./job";
 import Skill from "./skill";
-import Edu from "./edu";
+import Education from "./education";
 import Service from "./service";
 import JobModel from "../../models/job";
 import SkillModel from "../../models/skill";
-import EduModel from "../../models/edu";
+import EducationModel from "../../models/education";
 import ServiceModel from "../../models/service";
 
 export interface ListProps {
   headline: string;
-  list: (JobModel | SkillModel | EduModel | ServiceModel)[];
+  list: (JobModel | SkillModel | EducationModel | ServiceModel)[];
   tag: string;
 }
 
@@ -19,7 +19,7 @@ export const List: React.FC<ListProps> = (props) => {
   const components: any = {
     job: Job,
     skill: Skill,
-    edu: Edu,
+    education: Education,
     service: Service,
   };
   const TagName: any = components[props.tag || "job"];
@@ -32,7 +32,7 @@ export const List: React.FC<ListProps> = (props) => {
         titleType="title-left"
       />
       {props.list.map(
-        (item: SkillModel | JobModel | EduModel | ServiceModel, i: number) => (
+        (item: SkillModel | JobModel | EducationModel | ServiceModel, i: number) => (
           <TagName {...item} key={i} />
         )
       )}
