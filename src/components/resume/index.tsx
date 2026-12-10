@@ -24,7 +24,11 @@ export const Resume: React.FC<ResumeProps> = (props) => (
               list={props.service}
               tag="service"
             />
-            <List headline={props.eduHeadline} list={props.edu} tag="edu" />
+            <List
+              headline={props.eduHeadline}
+              list={props.edu}
+              tag="education"
+            />
           </Col>
           <Col md={6}>
             <List headline={props.jobsHeadline} list={props.jobs} tag="job" />

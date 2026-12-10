@@ -1,8 +1,7 @@
-export default interface Job {
-    timeframe_begin: string
-    timeframe_end: string
+import Experience from './experience'
+
+export default interface Job extends Experience {
     title: string
     company: string
-    summary?: string[]
-    image?: string
+    promotions?: number
 }

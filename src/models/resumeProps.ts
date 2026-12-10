@@ -1,6 +1,6 @@
 import Skill from './skill'
 import Job from './job'
-import Edu from './edu'
+import Education from './education'
 import Service from './service'
 
 export default interface resumeProps {
@@ -9,7 +9,7 @@ export default interface resumeProps {
     jobsHeadline: string;
     jobs: Job[];
     eduHeadline: string;
-    edu: Edu[];
+    edu: Education[];
     serviceHeadline: string;
     service: Service[];
 }
