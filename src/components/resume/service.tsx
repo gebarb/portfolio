@@ -8,7 +8,7 @@ export interface ServiceProps {
 
 export const Service: React.FC<ServiceProps> = (props) => (
   <React.Fragment>
-    <Badge variant="dark" className="badge float-right bg-medium">
+    <Badge bg="dark" className="float-end bg-medium">
       {props.timeframe}
     </Badge>
     <li>

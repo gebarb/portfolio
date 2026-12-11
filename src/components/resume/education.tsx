@@ -14,7 +14,7 @@ export interface EducationProps {
 
 export const Education: React.FC<EducationProps> = (props) => (
   <React.Fragment>
-    <Badge variant="dark" className="badge float-right bg-medium">
+    <Badge bg="dark" className="float-end bg-medium">
       {props.timeframe.begin} - {props.timeframe.end}
     </Badge>
     <h5>

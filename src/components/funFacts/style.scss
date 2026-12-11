@@ -1,8 +1,6 @@
 @import "../../variables";
 
 .fun-fact-card {
-  transition: transform 0.25s ease-in-out;
-
   .card-body {
     padding: 2rem 1.5rem;
     display: flex;
@@ -15,6 +13,9 @@
     font-size: 2.25rem;
     color: $primary;
     margin-bottom: 1rem;
+    transition:
+      transform 0.3s ease-in-out,
+      color 0.3s ease-in-out;
   }
 
   .card-text {
@@ -23,7 +24,11 @@
     margin-bottom: 0;
   }
 
-  &:hover {
-    transform: translateY(-4px);
+  &:hover,
+  &:focus-within {
+    .fun-fact-icon {
+      transform: scale(1.15);
+      color: scale-color($primary, $lightness: -15%);
+    }
   }
 }
