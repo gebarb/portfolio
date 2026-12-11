@@ -12,6 +12,7 @@ import Intro from "./components/intro";
 import Experience from "./components/experience";
 import Resume from "./components/resume";
 import Portfolio from "./components/portfolio";
+import FunFacts from "./components/funFacts";
 import Contact from "./components/contact";
 import Footer from "./components/footer";
 import BackToTop from "./components/backTop";
@@ -41,6 +42,7 @@ export const App = () => {
         <Intro />
         <Experience />
         <Portfolio />
+        <FunFacts />
         <Contact />
         {/*
         Using simplified Experience variant

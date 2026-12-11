@@ -26,6 +26,7 @@ export const initState: Portfolio = {
     experience: "Experience",
     resume: "Resume",
     contact: "Contact",
+    funFacts: "Fun Facts",
   },
   intro: {
     headline: "Howdy! Nice to meet you.",
@@ -410,6 +411,24 @@ export const initState: Portfolio = {
       ],
     },
   ],
+  funFacts: {
+    headline: "Fun Facts",
+    subhead: "Beyond the Resume",
+    facts: [
+      {
+        text: "Performed Mozart's Requiem at the Lincoln Center in NYC",
+        icon: "music",
+      },
+      {
+        text: "Former D1 athlete with 10+ years training clients",
+        icon: "dumbbell",
+      },
+      {
+        text: "Started working around age 12 on farms and landscaping",
+        icon: "seedling",
+      },
+    ],
+  },
   contact: {
     headline: "Work with me",
     offers: [
