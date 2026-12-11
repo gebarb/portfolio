@@ -6,7 +6,7 @@ import { smoothScroll } from "../../utilities";
 export const NavMenu: React.FC<Portfolio> = (props) => {
   return (
     <Navbar.Collapse id="basic-navbar-nav">
-      <Nav className="ml-auto" defaultActiveKey="#home">
+      <Nav className="ms-auto" defaultActiveKey="#home">
         <Nav.Link href="#home" onClick={(e: any) => smoothScroll(e, "home")}>
           {props.menu.home}
         </Nav.Link>

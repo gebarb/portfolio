@@ -1,39 +1,41 @@
 import React, { useEffect } from "react";
 import { FaChevronCircleUp } from "react-icons/fa";
-import $ from "jquery";
 import "./style.scss";
 
 const BackTop = () => {
   useEffect(() => {
-    $(".back-to-top").click(function() {
-      const VX_DURATION_MS = 1500;
-      $("html, body").animate(
-        { scrollTop: 0 },
-        VX_DURATION_MS,
-        "easeInOutExpo"
-      );
-      return false;
-    });
+    const backTopElm = document.querySelector(".back-to-top") as HTMLElement;
+    if (!backTopElm) return;
 
-    window.addEventListener("scroll", () => {
-      const OFFSET_VAL = 100;
-      const backTopElm = document.querySelector(".back-to-top") as HTMLElement;
+    const OFFSET_VAL = 100;
 
-      if (backTopElm !== null) {
-        if (window.pageYOffset > OFFSET_VAL) {
-          backTopElm.classList.remove("fadeOut");
-          backTopElm.style.display = "block";
-          backTopElm.classList.add("fadeIn");
-        } else {
-          backTopElm.classList.remove("fadeIn");
-          backTopElm.classList.add("fadeOut");
-        }
+    const onScroll = () => {
+      if (window.pageYOffset > OFFSET_VAL) {
+        backTopElm.classList.remove("animate__fadeOut");
+        backTopElm.style.display = "block";
+        backTopElm.classList.add("animate__fadeIn");
+      } else {
+        backTopElm.classList.remove("animate__fadeIn");
+        backTopElm.classList.add("animate__fadeOut");
       }
-    });
-  });
+    };
+
+    const onClick = (e: Event) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    backTopElm.addEventListener("click", onClick);
+    window.addEventListener("scroll", onScroll);
+
+    return () => {
+      backTopElm.removeEventListener("click", onClick);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, []);
 
   return (
-    <a href="/#" className="back-to-top animated">
+    <a href="/#" className="back-to-top animate__animated">
       <FaChevronCircleUp />
     </a>
   );

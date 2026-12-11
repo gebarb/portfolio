@@ -1,15 +1,22 @@
 import React from "react";
-import ReactDOM from "react-dom";
-import "react-app-polyfill/ie11";
-import "react-app-polyfill/stable";
+import { createRoot } from "react-dom/client";
 // Style.
 import "normalize.css";
-import "animate.css/animate.css";
+import "animate.css";
 import "./style.scss";
 // Browser JS.
-import "bootstrap/dist/js/bootstrap.min";
-import "jquery.easing";
+import bootstrap from "bootstrap/dist/js/bootstrap.bundle.min";
+
+(window as unknown as { bootstrap: typeof bootstrap }).bootstrap = bootstrap;
 
 import { App } from "./App";
 
-ReactDOM.render(<App></App>, document.getElementById("root"));
+const root = document.getElementById("root");
+
+if (root) {
+    createRoot(root).render(
+        <React.StrictMode>
+            <App />
+        </React.StrictMode>,
+    );
+}

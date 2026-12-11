@@ -19,6 +19,13 @@ a {
   transition: color 0.25s ease-in-out;
 }
 
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-color: #fff;
+  --bs-btn-disabled-color: #fff;
+}
+
 .box-shadow,
 .paralax-mf,
 .service-box,

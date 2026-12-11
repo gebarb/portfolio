@@ -1,5 +1,3 @@
-import $ from 'jquery'
-
 export const smoothScroll = (event: any, hash: string) => {
     // event.preventDefault()
 
@@ -16,7 +14,7 @@ export const smoothScroll = (event: any, hash: string) => {
         hashElm.offsetTop - (navbar.offsetHeight + 10) + collapseHeight
 
     if (hash && hashElm) {
-        $('html, body').animate({ scrollTop: scrollTo }, 800, 'easeInOutExpo')
+        window.scrollTo({ top: scrollTo, behavior: 'smooth' })
     }
 }
 

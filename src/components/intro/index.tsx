@@ -4,7 +4,7 @@ import { compose } from "redux";
 import { RootState } from "../../store/myTypes";
 import { Container } from "react-bootstrap";
 import { FaChevronCircleDown } from "react-icons/fa";
-import Typed from "react-typed";
+import { ReactTyped } from "react-typed";
 import { smoothScroll } from "../../utilities";
 import "./firefly.scss";
 import "./style.scss";
@@ -33,8 +33,8 @@ export const Intro: React.FC<IntroProps> = (props) => (
           <p className="intro-subtitle">
             <span className="text-slider-items"></span>
             <strong className="text-slider">
-              <Typed
-                strings={props.typed}
+              <ReactTyped
+                strings={props.typed ?? []}
                 typeSpeed={80}
                 backDelay={1100}
                 backSpeed={30}

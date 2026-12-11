@@ -4,7 +4,6 @@ import { compose } from "redux";
 import { RootState } from "../../store/myTypes";
 import { Container, Row, Col } from "react-bootstrap";
 import List from "./list";
-import Intro from "./intro";
 import ResumeProps from "../../models/resumeProps"
 
 export const Resume: React.FC<ResumeProps> = (props) => (
@@ -13,7 +12,6 @@ export const Resume: React.FC<ResumeProps> = (props) => (
       <Col className="shadow-sm p-5 bg-light">
         <Row>
           <Col md={6} style={{ padding: "25px" }}>
-            <Intro {...props} />
             <List
               headline={props.skillsHeadline}
               list={props.skills}
