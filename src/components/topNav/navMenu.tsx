@@ -3,7 +3,7 @@ import { Navbar, Nav } from "react-bootstrap";
 import Portfolio from "../../models/portfolio";
 import { smoothScroll } from "../../utilities";
 
-export const navMenu: React.FC<Portfolio> = (props) => {
+export const NavMenu: React.FC<Portfolio> = (props) => {
   return (
     <Navbar.Collapse id="basic-navbar-nav">
       <Nav className="ml-auto" defaultActiveKey="#home">
@@ -31,6 +31,12 @@ export const navMenu: React.FC<Portfolio> = (props) => {
           </Nav.Link>
         ))}
         <Nav.Link
+          href="#fun-facts"
+          onClick={(e: any) => smoothScroll(e, "fun-facts")}
+        >
+          {props.menu.funFacts}
+        </Nav.Link>
+        <Nav.Link
           href="#contact"
           onClick={(e: any) => smoothScroll(e, "contact")}
         >
@@ -41,4 +47,4 @@ export const navMenu: React.FC<Portfolio> = (props) => {
   );
 };
 
-export default navMenu;
+export default NavMenu;

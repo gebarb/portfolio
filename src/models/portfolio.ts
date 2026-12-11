@@ -5,6 +5,7 @@ import Social from './social'
 import Education from './education'
 import Service from './service'
 import Contact from './contact'
+import FunFacts from './funFacts'
 
 export default interface Portfolio {
     meta: {
@@ -18,6 +19,7 @@ export default interface Portfolio {
         experience: string
         resume: string
         contact: string
+        funFacts: string
     }
     intro: {
         headline: string
@@ -36,6 +38,7 @@ export default interface Portfolio {
         service: Service[]
     }
     sections: Section[]
+    funFacts: FunFacts
     contact: Contact
     footer: {
         social: Social[]

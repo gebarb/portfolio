@@ -1,0 +1,29 @@
+@import "../../variables";
+
+.fun-fact-card {
+  transition: transform 0.25s ease-in-out;
+
+  .card-body {
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .fun-fact-icon {
+    font-size: 2.25rem;
+    color: $primary;
+    margin-bottom: 1rem;
+  }
+
+  .card-text {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin-bottom: 0;
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
