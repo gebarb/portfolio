@@ -29,12 +29,14 @@ a {
 .card {
   transition:
     border-color 0.5s ease,
+    border-width 0.3s ease-in-out,
     box-shadow 0.3s ease-in-out,
     transform 0.3s ease-in-out;
 
   &:hover,
   &:focus-within {
     transform: translateY(-6px);
+    border-width: 2px;
     border-color: $primary;
     box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
   }
