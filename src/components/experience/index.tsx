@@ -4,6 +4,7 @@ import { compose } from "redux";
 import { RootState } from "../../store/myTypes";
 import { Container, Row, Col } from "react-bootstrap";
 import ExperienceCard from "./experienceCard";
+import ScrollRow from "../scrollRow";
 import JobModel from "../../models/job";
 import EducationModel from "../../models/education";
 import "./style.scss";
@@ -26,7 +27,7 @@ export const Experience: React.FC<{
           subhead={"Previous Roles & Education"}
         />
       </Row>
-      <Row className="d-flex flex-row flex-nowrap overflow-auto">
+      <ScrollRow>
         {props.experience.map((exp: JobModel | EducationModel, i: number) => {
           if (exp.image) images.push({ source: makePath(exp.image) });
 
@@ -36,7 +37,7 @@ export const Experience: React.FC<{
             </Col>
           );
         })}
-      </Row>
+      </ScrollRow>
     </Container>
   );
 };
