@@ -4,6 +4,7 @@ import ProjectCard from "./projectCard";
 import Project from "../../models/project";
 import Section from "../../models/section";
 import TitleBox from "../titleBox";
+import ScrollRow from "../scrollRow";
 
 export const ProjectSet: React.FC<Section> = (props) => {
   return (
@@ -14,7 +15,7 @@ export const ProjectSet: React.FC<Section> = (props) => {
           subhead={props.subhead}
         />
       </Row>
-      <Row className="d-flex flex-row flex-nowrap overflow-auto">
+      <ScrollRow>
         {props.projects.map((project: Project) => {
           return (
             <Col xl={4} md={6} className="mb-4" key={project.id}>
@@ -22,7 +23,7 @@ export const ProjectSet: React.FC<Section> = (props) => {
             </Col>
           );
         })}
-      </Row>
+      </ScrollRow>
     </Container>
   );
 };
